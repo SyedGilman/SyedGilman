@@ -1,35 +1,56 @@
+<!-- Animated Wave Header -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=Syed%20Gilman&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Linux%20Engineer&descAlignY=58&descSize=20" width="100%" />
+</div>
 
-<!-- Header Banner / Typing Effect -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Syed+Gilman+%F0%9F%91%8B;DevOps+%26+Cloud+Engineer;AWS+SAA-C03+%7C+RHCSA+%7C+EX188+%7C+CLA" alt="Typing SVG" />
+<!-- Typing Animation -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=AWS+Certified+Solutions+Architect+%E2%80%93+Associate+(SAA-C03);Red+Hat+Certified+System+Administrator+(RHCSA);Red+Hat+Cloud-Native+Developer+(EX188)+%7C+CLA;Building+Scalable+%26+Automated+Cloud+Infrastructure" alt="Typing SVG" />
+</div>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/syed-gilman-00407428a)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syedghilman56@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=SyedGilman&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge)](https://visitcount.itsvg.in)
-
+<!-- Social & Counter Badges -->
+<div align="center">
+  <a href="https://linkedin.com/in/syed-gilman-00407428a">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:syedghilman56@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=SyedGilman&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
 </div>
 
 ---
 
 ## 💫 About Me
-I'm **Syed Gilman**, a B.Tech Information Technology graduate and certified **DevOps & Cloud enthusiast**. I specialize in building reliable infrastructure, automating workflows, and managing containerized cloud-native environments.
 
-- 🔭 Exploring **Kubernetes**, **OpenShift**, **CI/CD automation**, and **Infrastructure as Code (Terraform)**
-- 🛠️ Experienced in **Linux administration**, **AWS**, **Docker**, **Podman**, and technical troubleshooting
-- 🌱 Always learning and solving technical challenges in the DevOps & Cloud ecosystem
+```yaml
+name: Syed Gilman
+role: DevOps & Cloud Engineer
+education: B.Tech in Information Technology
+certifications:
+  - AWS Certified Solutions Architect – Associate (SAA-C03)
+  - Red Hat Certified System Administrator (RHCSA – EX200)
+  - Red Hat Certified Developer in Cloud-Native Applications (EX188)
+  - Certified Linux Administrator (CLA)
+focus: [Linux, AWS, Docker, Podman, Kubernetes, OpenShift, Terraform, CI/CD]
+```
+
+- 🔭 Currently exploring **Kubernetes**, **OpenShift**, **CI/CD automation**, and **Infrastructure as Code (Terraform)**.
+- 🛠️ Hands-on experience in **Linux administration**, **AWS**, **Docker**, **Podman**, and technical troubleshooting.
+- ⚡ Passionate about building reliable infrastructure, automating workflows, and solving real-world engineering challenges.
 
 ---
 
 ## 💼 Experience
 
-### Technical Support Intern — Global IT Providers (GIP), Jaipur
-![Duration](https://img.shields.io/badge/Duration-12_Jan_2026_%E2%80%93_12_Jul_2026_(6_Months)-0EA5E9?style=flat-square&logo=clockify&logoColor=white)
+### Technical Support Intern — **Global IT Providers (GIP), Jaipur**
+![Duration](https://img.shields.io/badge/Duration-12_Jan_2026_%E2%80%93_12_Jul_2026_(6_Months)-0EA5E9?style=for-the-badge&logo=clockify&logoColor=white)
 
 - Worked hands-on with **Linux** system administration, **AWS**, **Docker**, **Docker Compose**, and technical troubleshooting.
-- Supported containerization and cloud-native workflows, including **Podman**, **Kubernetes**, **Git**, and **Bash scripting**.
-- Assisted with diagnosing and resolving system, networking, and environment-level issues to ensure reliable operations.
+- Supported containerization and cloud-native workflows using **Podman**, **Kubernetes**, **Git**, and **Bash scripting**.
+- Diagnosed and resolved system, networking, and environment-level issues to maintain smooth operations.
 
 ---
 
@@ -50,42 +71,32 @@ I'm **Syed Gilman**, a B.Tech Information Technology graduate and certified **De
 ## 💻 Tech Stack
 
 <div align="center">
-
-<!-- Cloud & OS -->
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-1A73E8?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-1F2937?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Bash Script](https://img.shields.io/badge/Bash_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=4EAA25)
-
-<!-- Containers & IaC -->
-![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
-<!-- CI/CD & Version Control -->
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-<!-- Databases -->
-![Amazon DynamoDB](https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-
+  <img src="https://skillicons.dev/icons?i=aws,gcp,linux,bash,docker,kubernetes,terraform,jenkins,githubactions,git,github,dynamodb,mysql&perline=7&theme=dark" alt="Tech Stack" />
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
-
-<img src="https://github-readme-stats.shion.dev/api?username=SyedGilman&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=38BDF8&icon_color=7C3AED&text_color=E2E8F0&bg_color=0F172A" alt="SyedGilman's GitHub Stats" />
-<br/>
-<img src="https://streak-stats.demolab.com/?user=SyedGilman&theme=tokyonight&hide_border=true&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8&background=0F172A" alt="SyedGilman's Streak Stats" />
-<br/>
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=SyedGilman&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&title_color=38BDF8&text_color=E2E8F0&bg_color=0F172A" alt="Top Languages" />
-
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=SyedGilman&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=38BDF8&icon_color=7C3AED&text_color=E2E8F0&bg_color=0F172A" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SyedGilman&layout=compact&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=38BDF8&text_color=E2E8F0&bg_color=0F172A" alt="Top Languages" />
 </div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=SyedGilman&theme=tokyonight&hide_border=true&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8&background=0F172A" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<!-- Contribution Activity Graph -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SyedGilman&bg_color=0F172A&color=38BDF8&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+</div>
+
+<!-- Animated Wave Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%" />
+</div>
