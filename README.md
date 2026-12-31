@@ -25,21 +25,15 @@
 
 ## 💫 About Me
 
-```yaml
-name: Syed Gilman
-role: DevOps & Cloud Engineer
-education: B.Tech in Information Technology
-certifications:
-  - AWS Certified Solutions Architect – Associate (SAA-C03)
-  - Red Hat Certified System Administrator (RHCSA – EX200)
-  - Red Hat Certified Developer in Cloud-Native Applications (EX188)
-  - Certified Linux Administrator (CLA)
-focus: [Linux, AWS, Docker, Podman, Kubernetes, OpenShift, Terraform, CI/CD]
-```
+I'm **Syed Gilman**, a **2026 B.Tech Information Technology** graduate (MGM University) and a **DevOps & Cloud Engineer** focused on building reliable, automated, and containerized infrastructure.
 
-- 🔭 Currently exploring **Kubernetes**, **OpenShift**, **CI/CD automation**, and **Infrastructure as Code (Terraform)**.
-- 🛠️ Hands-on experience in **Linux administration**, **AWS**, **Docker**, **Podman**, and technical troubleshooting.
-- ⚡ Passionate about building reliable infrastructure, automating workflows, and solving real-world engineering challenges.
+With hands-on experience in **Linux system administration, AWS, Docker, Podman, Kubernetes, and Terraform**, I enjoy turning manual workflows into clean, repeatable automation and solving real-world infrastructure challenges.
+
+- 🎓 **Education:** B.Tech in Information Technology — MGM University (2026)
+- 💼 **Open To:** Entry-level **DevOps**, **Cloud**, **Linux**, **SRE**, & **Technical Support Engineer** roles
+- 🔭 **Currently Working On:** Kubernetes, OpenShift, CI/CD pipelines (Jenkins & GitHub Actions), and Terraform IaC
+- 🛠️ **Core Strengths:** Linux troubleshooting, containerization, multi-tier AWS architectures, and Bash scripting
+- ⚡ **Fun Fact:** Always learning by breaking and fixing things inside live lab environments
 
 ---
 
